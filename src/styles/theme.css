@@ -1,0 +1,49 @@
+:root {
+  /* Colors */
+  --color-primary: #854d67;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #ffb7d5;
+  --color-on-primary-container: #7c445e;
+  --color-primary-fixed: #ffd8e6;
+
+  --color-secondary: #79564c;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fed0c3;
+  --color-on-secondary-container: #79574d;
+
+  --color-tertiary: #625f4e;
+  --color-tertiary-container: #d1ccb7;
+
+  --color-surface: #f9f9f9;
+  --color-surface-dim: #dadada;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3f4;
+  --color-surface-container: #eeeeee;
+  --color-surface-container-high: #e8e8e8;
+
+  --color-on-surface: #1a1c1c;
+  --color-on-surface-variant: #504348;
+
+  --color-outline: #837378;
+  --color-outline-variant: #d4c2c7;
+  --color-accent-rose: #e87da1;
+
+  /* Typography */
+  --font-headline: 'Playfair Display', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-label: 'Be Vietnam Pro', sans-serif;
+
+  /* Border Radii */
+  --radius-sm: 0.25rem;
+  --radius-default: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Shadows & Depth */
+  --shadow-soft: 0 4px 15px rgba(121, 86, 76, 0.08);
+  --shadow-card: 0 6px 20px rgba(133, 77, 103, 0.12);
+  --shadow-button: 0 4px 12px rgba(133, 77, 103, 0.2);
+  --shadow-inner-glow: inset 0 2px 4px rgba(255, 255, 255, 0.8);
+}

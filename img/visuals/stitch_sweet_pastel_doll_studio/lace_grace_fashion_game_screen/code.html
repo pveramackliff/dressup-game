@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lace &amp; Grace Fashion - Closet</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#854d67",
+                        "on-surface": "#1a1c1c",
+                        "tertiary-container": "#d1ccb7",
+                        "surface-variant": "#e2e2e2",
+                        "primary-fixed": "#ffd8e6",
+                        "secondary-container": "#fed0c3",
+                        "on-secondary-fixed-variant": "#5f3f36",
+                        "inverse-on-surface": "#f0f1f1",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#595646",
+                        "tertiary-fixed": "#e8e3cd",
+                        "on-error": "#ffffff",
+                        "tertiary": "#625f4e",
+                        "tertiary-fixed-dim": "#ccc7b2",
+                        "primary-container": "#ffb7d5",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#6a364f",
+                        "on-primary-fixed": "#360a22",
+                        "secondary": "#79564c",
+                        "on-primary-container": "#7c445e",
+                        "primary": "#854d67",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-container": "#79574d",
+                        "secondary-fixed-dim": "#e9bcb0",
+                        "on-tertiary-fixed": "#1e1c0f",
+                        "outline-variant": "#d4c2c7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#2d150e",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#4a4737",
+                        "surface-bright": "#f9f9f9",
+                        "outline": "#837378",
+                        "error-container": "#ffdad6",
+                        "surface": "#f9f9f9",
+                        "background": "#f9f9f9",
+                        "on-surface-variant": "#504348",
+                        "primary-fixed-dim": "#fab2d0",
+                        "inverse-primary": "#fab2d0",
+                        "surface-container-low": "#f3f3f4",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-dim": "#dadada",
+                        "secondary-fixed": "#ffdbd1",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2f3131",
+                        "surface-container-highest": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "margin-mobile": "20px",
+                        "unit": "4px",
+                        "margin-desktop": "40px",
+                        "container-padding": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-lg": ["Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "26px", "fontWeight": "500" }],
+                        "headline-lg": ["42px", { "lineHeight": "52px", "letterSpacing": "1px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-image: repeating-linear-gradient(
+                45deg,
+                #fff 0,
+                #fff 10px,
+                #ffd8e6 10px,
+                #ffd8e6 20px
+            );
+        }
+        .scallop-bottom {
+            background-image: radial-gradient(circle at 10px 0, transparent 10px, currentColor 11px);
+            background-size: 20px 20px;
+            background-repeat: repeat-x;
+            height: 10px;
+            width: 100%;
+            display: block;
+        }
+        .lace-border {
+            border: 2px dashed #854d67;
+            padding: 4px;
+            background-clip: content-box;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 border-b-4 border-double border-primary shadow-md z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4">
+<div class="font-headline-lg text-headline-lg text-primary italic">
+                Lace &amp; Grace Fashion
+            </div>
+<nav class="hidden md:flex gap-6">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-lg text-label-lg" href="#">Closet</a>
+<a class="text-on-surface-variant font-medium font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary-container rounded-full px-3 py-1 transition-all" href="#">Shop</a>
+<a class="text-on-surface-variant font-medium font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary-container rounded-full px-3 py-1 transition-all" href="#">Gallery</a>
+</nav>
+<div class="flex gap-4">
+<button class="text-primary hover:bg-primary-container hover:text-on-primary-container rounded-full p-2 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<button class="text-primary hover:bg-primary-container hover:text-on-primary-container rounded-full p-2 transition-all">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<div class="border-b-4 border-dotted border-outline-variant w-full"></div>
+</header>
+<div class="flex-1 flex flex-row overflow-hidden pt-[88px]">
+<!-- SideNavBar Left (Categories) -->
+<aside class="w-64 bg-surface-container-low h-full flex flex-col py-6 gap-2 rounded-r-xl border-r-4 border-dashed border-primary shadow-lg overflow-y-auto hidden md:flex">
+<div class="px-4 mb-6 text-center border-b-2 border-primary-container pb-4">
+<h2 class="font-headline-sm text-headline-sm text-secondary">Wardrobe</h2>
+<p class="font-label-sm text-label-sm text-secondary opacity-80">Mix &amp; Match!</p>
+</div>
+<nav class="flex flex-col gap-2 font-label-sm text-label-sm">
+<a class="flex items-center gap-3 bg-primary text-on-primary rounded-lg p-3 mx-2 shadow-inner transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">checkroom</span>
+                    Dresses
+                </a>
+<a class="flex items-center gap-3 text-secondary p-3 mx-2 hover:bg-secondary-container hover:text-on-secondary-container rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">face</span>
+                    Hair
+                </a>
+<a class="flex items-center gap-3 text-secondary p-3 mx-2 hover:bg-secondary-container hover:text-on-secondary-container rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">styler</span>
+                    Tops
+                </a>
+<a class="flex items-center gap-3 text-secondary p-3 mx-2 hover:bg-secondary-container hover:text-on-secondary-container rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">apparel</span>
+                    Bottoms
+                </a>
+<a class="flex items-center gap-3 text-secondary p-3 mx-2 hover:bg-secondary-container hover:text-on-secondary-container rounded-lg transition-transform hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+                    Shoes
+                </a>
+</nav>
+<div class="mt-auto px-4 pt-4">
+<button class="w-full bg-gradient-to-r from-primary to-primary-fixed text-on-primary font-label-lg text-label-lg py-3 rounded-full border-2 border-on-primary-fixed shadow-md hover:scale-105 transition-transform">
+                    Save Look
+                </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="flex-1 relative bg-surface-container-lowest m-4 rounded-xl shadow-lg border-4 border-double border-primary overflow-hidden flex flex-col">
+<!-- decorative header -->
+<div class="bg-primary-container text-on-primary-container py-2 text-center font-headline-sm text-headline-sm relative">
+<span class="relative z-10 bg-surface-container-lowest px-4 py-1 rounded-full border-2 border-primary text-primary shadow-sm inline-flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">favorite</span>
+                    My Avatar
+                    <span class="material-symbols-outlined text-sm">favorite</span>
+</span>
+<div class="absolute bottom-0 left-0 text-primary-container scallop-bottom"></div>
+</div>
+<div class="flex-1 flex items-center justify-center relative p-8">
+<!-- Avatar Placeholder -->
+<div class="relative w-full max-w-md h-[600px] lace-border bg-white rounded-lg flex items-center justify-center overflow-hidden shadow-inner">
+<img class="h-full w-auto object-contain z-10" data-alt="A highly detailed 2D anime-style doll avatar, full body shot, wearing a cute pastel pink and white frilly dress. The doll has long brown hair with soft curls, large expressive eyes, and soft rosy cheeks. The style is reminiscent of mid-2000s Japanese dress-up games, with a maximalist aesthetic, soft shading, and high-quality linework. The background is completely transparent or plain white to emphasize the character." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWd4wkw7hEo8rrcy_2Xz1kztknErsh5E55K5HePOzEbwvxJeFpn784_kVmbbOXVb95_UMGmR9lUpN0wO2aDvF1k5d2Sc9p9E49AA9G277UehPkg3a8mNSi3K82gYOLWj_seIKTuqsfgGHXzYEG-M-iXPKKBtDETjtXNCpSdow4wiEQotaG7ow7mv5HJte6gaYytO_Iqy5KlvXxvoBu8KlZ4bDz513dyxBHG5NOG_QjvWfzNXuTUCIj"/>
+<!-- Decorative background elements behind avatar -->
+<div class="absolute inset-0 bg-primary-fixed opacity-20" style="background-image: radial-gradient(#854d67 1px, transparent 1px); background-size: 20px 20px;"></div>
+</div>
+<!-- Floating decor -->
+<div class="absolute top-10 left-10 text-primary opacity-50 rotate-12">
+<span class="material-symbols-outlined text-6xl">favorite</span>
+</div>
+<div class="absolute bottom-20 right-10 text-primary-container rotate-[-15deg]">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+</div>
+</main>
+<!-- SideNavBar Right (Items Grid) -->
+<aside class="w-80 bg-surface-container-low h-full flex flex-col p-4 rounded-l-xl border-l-4 border-dashed border-primary shadow-lg overflow-y-auto hidden md:flex">
+<div class="mb-4 text-center border-b-2 border-primary-container pb-2">
+<h3 class="font-headline-sm text-headline-sm text-secondary">Select Item</h3>
+</div>
+<!-- Bento Grid for Items -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Item Card 1 -->
+<div class="bg-white rounded-lg border-2 border-outline-variant p-2 shadow-sm hover:border-primary hover:shadow-md transition-all cursor-pointer group flex flex-col items-center">
+<div class="w-full h-24 bg-surface-container rounded mb-2 flex items-center justify-center">
+<img class="h-full object-contain mix-blend-multiply" data-alt="A detailed illustration of a cute pastel pink ruffled mini dress with white lace trim and a small bow at the waist. The style is 2D anime fashion, soft shading, high-quality, mid-2000s dress-up game aesthetic on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt1Yhd-ljSzhiSW7VYC7bm3GQhLjPpoUJHomEEnp7ib269PBIfi3ME_4feQBwdJiObgqro6njXObVmFXQRCTFDIa-vMLc8HAg7VBuoP3ffMKX-6mRZt3EW25dSqDJx2Hy0jmk7c-umeOASm8sX6QpXQN3XzhK41oXXYrnVlwE6PL-6nEA9pWcF0sYbZXCKuIKb7vaMQROMVbifLY5in926yWOqJcjxCTrLJVKmUpUsnWEvNKa8O1Va"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary">Frilly Pink</span>
+</div>
+<!-- Item Card 2 -->
+<div class="bg-primary-container rounded-lg border-2 border-primary p-2 shadow-md hover:scale-105 transition-all cursor-pointer flex flex-col items-center relative overflow-hidden">
+<div class="absolute -right-2 -top-2 bg-secondary text-on-secondary text-[10px] font-bold px-2 py-1 rounded-full rotate-12 shadow-sm z-10">Equipped</div>
+<div class="w-full h-24 bg-white rounded mb-2 flex items-center justify-center lace-border">
+<img class="h-full object-contain mix-blend-multiply" data-alt="A detailed illustration of an elegant white summer dress with light blue floral patterns and a wide skirt. The style is 2D anime fashion, soft shading, high-quality, mid-2000s dress-up game aesthetic on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVbO2UnZ7It19rlD5buS26yLH-EUvKkcIW3-b9fEN5ZtoJ_s8KIBHGKzg2-N-3ZUsb0Pjh8hn2tmW-DsrdlY_P-8M9oxE3QIg1G_PaqJDKxGiBM5eZLu8vfZbFcTavbkJSB1iXeWJVASAqZh-pwx1_AxSzoxoTvuQ2GT4x2T2wPoaFGe4a6ilnNEzdVUIQj6QZ3iDHgcO71VX4Gpi5a3I0gmMJ19J_mrVIH-lMSyzVbe8qTAF1LdEN"/>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Summer Breeze</span>
+</div>
+<!-- Item Card 3 -->
+<div class="bg-white rounded-lg border-2 border-outline-variant p-2 shadow-sm hover:border-primary hover:shadow-md transition-all cursor-pointer group flex flex-col items-center">
+<div class="w-full h-24 bg-surface-container rounded mb-2 flex items-center justify-center">
+<img class="h-full object-contain mix-blend-multiply" data-alt="A detailed illustration of a gothic lolita style black dress with white lace details and a corset bodice. The style is 2D anime fashion, soft shading, high-quality, mid-2000s dress-up game aesthetic on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpz9THLmFsXelQoatW_IcX-eNf3q8E_yC0uJmATGRJQBClEwhdAbimoEa50CT-y_AzydYRGVKzCbAzmgc9aYvXWfp3imaWUIXSeX1BHB1ouK1JDC_QZ4p5cZ3kE79inxgVAX-RAdPlT2kvfnZsZ61XfDOoZh6NEiyK0nkJh2Ni_4wcTa4oODrSvDhY0Xtte3HMMykSOdnFivS-tzb1q2uHGi45phWznSN_PuTirNkxC1_-jRnL01Tu"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary">Gothic Lace</span>
+</div>
+<!-- Item Card 4 -->
+<div class="bg-white rounded-lg border-2 border-outline-variant p-2 shadow-sm hover:border-primary hover:shadow-md transition-all cursor-pointer group flex flex-col items-center">
+<div class="w-full h-24 bg-surface-container rounded mb-2 flex items-center justify-center">
+<img class="h-full object-contain mix-blend-multiply" data-alt="A detailed illustration of a casual denim overall dress with a striped t-shirt underneath. The style is 2D anime fashion, soft shading, high-quality, mid-2000s dress-up game aesthetic on a white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfRq4p4VV2MBDMzRttuaYvWWwy2H7MGKHIjVLhm6uL4mW3Ilh7KMI_PB4lZAiDIgjW_RzwrGmFuXtXFUH14lqKtlEQnqfAEkldtNeWHEnDLimffeFbp9dwzZ3H_uyUMlPpVPMiIhCveOarNmxgR34Ijm7Vcb-0sqc4CFYCYa1SdgGNgV64cbj66-uhfQwwaVsCG7rrg_TUzR5-llu_dKw2Zickd01L0yQPefkRjjPIOLERky1MM_oq"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary">Denim Days</span>
+</div>
+<!-- Item Card 5 -->
+<div class="bg-white rounded-lg border-2 border-outline-variant p-2 shadow-sm hover:border-primary hover:shadow-md transition-all cursor-pointer group flex flex-col items-center">
+<div class="w-full h-24 bg-surface-container rounded mb-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-outline">lock</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline-variant">Locked</span>
+</div>
+</div>
+<div class="mt-auto pt-4 flex justify-between items-center px-2">
+<button class="text-secondary hover:text-primary">
+<span class="material-symbols-outlined text-3xl">chevron_left</span>
+</button>
+<span class="font-label-sm text-label-sm text-secondary">Page 1 / 3</span>
+<button class="text-secondary hover:text-primary">
+<span class="material-symbols-outlined text-3xl">chevron_right</span>
+</button>
+</div>
+</aside>
+</div>
+<!-- Footer -->
+<footer class="bg-secondary-container w-full flex flex-col items-center gap-4 py-8 px-margin-desktop full-width border-t-8 border-double border-primary-container relative z-50">
+<div class="font-headline-sm text-headline-sm text-primary">
+            Lace &amp; Grace Fashion
+        </div>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-secondary-container opacity-80 hover:opacity-100 hover:underline" href="#">Privacy</a>
+<a class="font-label-sm text-label-sm text-on-secondary-container opacity-80 hover:opacity-100 hover:underline" href="#">Terms</a>
+<a class="font-label-sm text-label-sm text-on-secondary-container opacity-80 hover:opacity-100 hover:underline" href="#">Support</a>
+</div>
+<div class="font-label-sm text-label-sm text-on-secondary-container opacity-80 mt-2">
+            © 2024 Lace &amp; Grace Studio. Made with love and ribbons.
+        </div>
+</footer>
+</body></html>

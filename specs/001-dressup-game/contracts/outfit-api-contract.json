@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OutfitApiContract",
+  "description": "API Contract for saving, retrieving, and listing dress-up outfit states (future backend integration)",
+  "endpoints": {
+    "GET /api/v1/catalog": {
+      "summary": "Fetch dynamic catalog of categories and available WebP items",
+      "response": {
+        "200": {
+          "categories": [
+            {
+              "id": "vestidos",
+              "name": "Vestidos",
+              "iconClass": "fa-solid fa-shirt",
+              "zIndex": 30,
+              "items": [
+                {
+                  "id": "vestido_A",
+                  "name": "Vestido A",
+                  "imagePath": "/img/webp angelic prueba/vestidos/vestido_A.webp"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "POST /api/v1/outfits": {
+      "summary": "Save an outfit creation state",
+      "requestBody": {
+        "name": "My Kawaii Outfit",
+        "equipped": {
+          "cuerpo": "cuerpo_1",
+          "pelos": "pelo_A1",
+          "shoes": "shoes_A1",
+          "vestidos": "vestido_A"
+        }
+      },
+      "response": {
+        "201": {
+          "id": "outfit_12345",
+          "name": "My Kawaii Outfit",
+          "createdAt": "2026-08-06T18:40:00Z"
+        }
+      }
+    }
+  }
+}
